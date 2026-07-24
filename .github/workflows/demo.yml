@@ -2,15 +2,15 @@ name: "main-demo"
 
 on:
   workflow_dispatch:
-  inputs:
-    first_name:
-      description: "Enter your first name"
-      required: true
-      default: "Vishal"
-    last_name:
-      description: "Enter your last name"
-      required: true
-      default: "Tyagi"
+    inputs:
+      first_name:
+        description: "Enter your first name"
+        required: true
+        default: "Vishal"
+      last_name:
+        description: "Enter your last name"
+        required: true
+        default: "Tyagi"
 
 
 jobs:
