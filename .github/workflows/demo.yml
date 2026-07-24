@@ -46,6 +46,6 @@ jobs:
     steps:
       - name: "printing abouve job outptu"
         run: |
-          echo "First Name: ${{ needs.name_extract.outputs.first_name }}"
-          echo "Last Name: ${{ needs.name_extract.outputs.last_name }}"
+          echo "First Name: ${{ needs.name_extract.outputs.fname }}"
+          echo "Last Name: ${{ needs.name_extract.outputs.lname }}"
           echo "Full Name: ${{ needs.name_extract.outputs.full_name }}"
